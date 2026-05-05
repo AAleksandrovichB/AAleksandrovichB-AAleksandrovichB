@@ -33,11 +33,6 @@
 | [halat-analytics](https://github.com/AAleksandrovichB/halat-analytics) | MySQL · Power BI | Ранжирование 98 SKUs по прибыли и ABC-анализ текстильного ассортимента |
 | [unit-economics-superstore](https://github.com/AAleksandrovichB/unit-economics-superstore) | SQL · Power BI | Анализ юнит-экономики: AOV, APC, CM Ratio по сегментам покупателей |
 
----
-
-### 📈 Активность
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AAleksandrovichB&show_icons=true&hide_border=true&hide_title=true&theme=default)
 
 ---
 
